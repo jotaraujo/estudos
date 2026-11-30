@@ -16,14 +16,16 @@ Este repositório foi criado com o objetivo de centralizar exercícios e desafio
 
 ```
 exercises/
-├── frontend-mentor        # Exercícios do Frontend Mentor
-├── react/                 # Exercícios de React.Js
-├── grupo_de_estudos/      # Exercícios do grupo de estudos
+├── typescript/            # Exercícios de TypeScript (NNN-slug)
+├── node/                  # Exercícios de Node.js (NNN-slug)
+├── sql/                   # Exercícios de SQL (NNN-slug)
 ├── logica/                # Exercícios de lógica de programação
 │   ├── codewars/          # Desafios da plataforma Codewars
 │   └── hackerrank/        # Desafios do HackerRank
 └── README.md              # Este arquivo
 ```
+
+Nas pastas `typescript/`, `node/` e `sql/`, cada exercício fica em uma pasta `NNN-slug`, onde `NNN` é o número do exercício no banco correspondente do Notion. A regra completa está no README de cada pasta.
 
 ## 🛠️ Tecnologias
 
@@ -61,7 +63,7 @@ Este é um repositório pessoal de aprendizado. Sugestões, feedbacks e recomend
 
 ---
 
-**Última atualização**: Março de 2026
+**Última atualização**: Novembro de 2026
 
 *"A prática deliberada e consistente é a chave para o domínio em programação."*
 
