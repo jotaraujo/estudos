@@ -19,6 +19,7 @@ exercises/
 ├── typescript/            # Exercícios de TypeScript (NNN-slug)
 ├── node/                  # Exercícios de Node.js (NNN-slug)
 ├── sql/                   # Exercícios de SQL (NNN-slug)
+├── react/                 # Exercícios de React (NNN-slug)
 ├── logica/                # Exercícios de lógica de programação
 │   ├── codewars/          # Desafios da plataforma Codewars
 │   └── hackerrank/        # Desafios do HackerRank
