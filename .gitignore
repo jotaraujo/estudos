@@ -1,0 +1,22 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+.vite/
+.next/
+coverage/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Bancos locais de estudo
+*.db
+*.sqlite
+*.sqlite3
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+*.log
