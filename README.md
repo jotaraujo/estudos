@@ -57,7 +57,6 @@ Este é um repositório pessoal de aprendizado. Sugestões, feedbacks e recomend
 ## 📚 Recursos Utilizados
 
 - [Codewars](https://www.codewars.com/) - Plataforma de programação
-- [Frontend Mentor](https://www.frontendmentor.io/) - Projetos frontend
 - [HackerRank](https://www.hackerrank.com/) - Desafios de programação
 - Grupos de estudo e comunidades de desenvolvimento
 
